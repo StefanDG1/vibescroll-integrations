@@ -14,7 +14,7 @@ For saved posts, use `executor=gateway` and omit `analysisMode`. Auto generates 
 
 ## How Auto uses credits
 
-Hosted post analysis uses GPT-6.3 Astra within the quoted VibeScroll credit limit. If this model is unavailable, the service stops without switching providers. Project settings remain independent. A ChatGPT subscription does not fund a server API call merely because the request came from ChatGPT.
+Check the returned Auto policy on every new quote. The service chooses the model once it can inspect the evidence. GPT-6 Luna High reads video, mixed posts and text. GPT-6.1 Terra Medium reads image-only posts. A verified invalid Luna result can receive one Terra replacement within the original maximum. Timeouts, missing receipts and funding errors never authorize another call. The actual model appears in version history. Cached versions keep their original attribution. Project settings remain independent.
 
 An assistant can still read existing evidence and discuss a post in chat. Starting a new VibeScroll analysis requires the approved Auto route.
 

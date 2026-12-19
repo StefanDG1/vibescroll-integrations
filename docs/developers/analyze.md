@@ -10,7 +10,7 @@ Get insights from a saved supported post while keeping its actual route, progres
 4. For a new prepared request, call `quote_video_analysis`. Managed post analysis uses Auto. Omit model and effort. Review the quoted model, reasoning level, route, maximum credits and evidence reuse before accepting.
 5. Start an accepted quote with `start_video_analysis`, keeping its exact quote hash, maximum, settings and one stable key.
 
-For saved posts, use `executor=gateway`. If a client still proposes an earlier subscription route, refresh its tools and review a new Auto estimate. A saved link can stay in your library without analysis.
+For saved posts, use `executor=gateway` and omit `analysisMode`. Auto generates insights from the available evidence, including images. Earlier lessons remain readable through `analysis_version`. If a client offers a retired option, refresh its tools and review a new Auto estimate. A saved link can stay in your library without analysis.
 
 ## How Auto uses credits
 

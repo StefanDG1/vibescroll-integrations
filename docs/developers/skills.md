@@ -97,8 +97,8 @@ Record only an explicit current-evidence judgment. Keep useful, not relevant, al
 
 [MCP Events](https://developers.openai.com/plugins/build/mcp-events) lets ChatGPT subscribe to server updates. A user chooses the monitor and what the configured task does when an event arrives. VibeScroll's saved-link route uses an exact saved analysis intent and current authority before it starts work.
 
-The existing prepared route performs downloading/transcription/frame extraction on the service. A native task reads the retained evidence, inspects JPEGs and completes its exact leased analysis. It does not need a new downloader or transcription runtime for that prepared branch.
+Auto prepares the evidence and analyzes the saved post on VibeScroll’s servers. The assistant can read the retained result and its citations.
 
-The native monitor prompt is not automatically installed into every chat. An event does not grant access by itself and is not a guarantee that a dormant unrelated conversation will reply. Refreshing tool metadata and renewing OAuth are also different actions from creating or changing a monitor.
+A completion notification reports a result. It never grants permission to start new work.
 
 [Read the current guide on VibeScroll](https://scroll.companynerve.com/docs/mcp/skills)

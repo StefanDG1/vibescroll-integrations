@@ -27,7 +27,6 @@ Keep the source separate from generated claims and private project decisions. Tr
 | `get_proposal_discussion`         | Current plan/context, discussion, latest operations and issue state                                   | 20 non-tool discussion messages per page                                                                                                 |
 | `video_analysis_status`           | Executor, stages, quote/charge/billing, failure, catalog/version/post links                           | Last 20 stages; no private logs or raw provider response                                                                                 |
 | `analysis_version`                | Saved output, model provenance and version/evidence hashes                                            | Assistant reads suppress the raw post, frame list and evidence details                                                                   |
-| `work_cloud_retained_frame`       | One authorized retained JPEG plus integrity metadata                                                  | Up to 150,000 bytes for managed captures and 300,000 for private samples. A frame only shows its own instant.                                           |
 
 These are source-derived contract/read bounds, not measured total database bytes or a promise that every result fills its maximum.
 

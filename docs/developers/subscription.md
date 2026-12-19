@@ -11,7 +11,6 @@ Yes, you can use the model allowance of your signed-in ChatGPT or Codex host for
 | Store a discussion message or completion report                   | VibeScroll validates and stores the supplied text            | No model generation from the persistence tool                                               |
 | `start_project_plan` or a generating `reply_to_project_plan`      | VibeScroll's hosted API service                              | Quoted VibeScroll credits and provider funding                                              |
 | `start_video_analysis` with `executor=gateway`                    | Server preparation, then an API model                        | Quoted preparation/analysis credits and provider funding                                    |
-| Prepared video with `executor=work_cloud`                         | Server preparation, then the configured native host task     | Preparation may use VibeScroll credits; host analysis uses that user's plan and task limits |
 
 Calling an API-start tool from a subscribed chat does not change its funding route. Conversely, saving a plan written by the chat does not require another API model to rewrite it. Source retrieval, transcription, storage and database delivery can still have infrastructure cost even when reasoning uses the host's allowance.
 
@@ -33,8 +32,8 @@ The host counts its own model messages, context, reasoning and supported task us
 
 ## Current supported direction
 
-Use MCP reads and chat-authored proposals when you are already working in ChatGPT/Codex. Use the explicit credit route for work you want VibeScroll's website to execute independently. Native subscription-funded video analysis still uses the configured host task; general commercial subscription inference directly on VibeScroll's servers remains gated and is not enabled by this OAuth connection.
+Use MCP reads and chat-authored proposals when you are already working in ChatGPT or Codex. VibeScroll uses Auto for new post analysis and charges against your VibeScroll credit limit.
 
-For a prepared transcript and screenshots, an appropriately equipped active host could reason over that evidence without downloading or transcribing the video again. The existing production completion/lease route is bound to the native task. A generic “complete prepared analysis from any ordinary chat” contract remains a possible future simplification, not a claim about every current host.
+Older results keep their original provider and usage records. Read or compare them without starting a new analysis.
 
 [Read the current guide on VibeScroll](https://scroll.companynerve.com/docs/mcp/subscription)

@@ -14,7 +14,7 @@ These reads generate no analysis. Keep immutable version IDs separate from the c
 
 For the prepared route, review `quote_video_analysis` with `reanalyze=true` and start only the exact accepted quote. Reusable retained evidence can avoid another download or transcription. The quote states what is actually reused and funded.
 
-For a supported native retained-evidence request, use `request_analysis_version` with the current selection revision and a stable key. Keep its attempt ID throughout the worker lease. The worker must inspect actual retained JPEGs before completion. This route grants no new downloader, ASR or paid API authority.
+For a new analysis, use the quoted Auto route. A previous subscription-funded result remains available in history while its evidence is retained.
 
 The incumbent remains available while the candidate is waiting or running. If the start reply is unknown, reconcile the existing attempt. A confirmed failure does not erase the good version or justify switching funding.
 

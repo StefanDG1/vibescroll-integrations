@@ -10,19 +10,19 @@ Get insights from a saved supported post while keeping its actual route, progres
 4. For a new prepared request, call `quote_video_analysis`. Managed post analysis uses Auto. Omit model and effort. Review the quoted model, reasoning level, route, maximum credits and evidence reuse before accepting.
 5. Start an accepted quote with `start_video_analysis`, keeping its exact quote hash, maximum, settings and one stable key.
 
-The ordinary configured native flow can return a `request_analysis` next action. Follow that returned action with its exact source and profile. Do not replace it with a different executor or funding mode.
+For saved posts, use `executor=gateway`. If a client still proposes an earlier subscription route, refresh its tools and review a new Auto estimate. A saved link can stay in your library without analysis.
 
-## Use the chosen funding route
+## How Auto uses credits
 
 Hosted post analysis uses GPT-6.3 Astra within the quoted VibeScroll credit limit. If this model is unavailable, the service stops without switching providers. Project settings remain independent. A ChatGPT subscription does not fund a server API call merely because the request came from ChatGPT.
 
-The prepared `work_cloud` route uses server preparation and a configured native task for analysis. Preparation may cost credits; the native reasoning uses that user's host allowance. The task reads retained evidence and actual JPEGs. An arbitrary active chat is not automatically that authorized task. Local execution remains deferred.
+An assistant can still read existing evidence and discuss a post in chat. Starting a new VibeScroll analysis requires the approved Auto route.
 
 ## Follow observed progress
 
 Use `video_analysis_status` for preparation, analysis, validation and saved-result state. Open the returned post link to resume the same work on the website. A quote maximum or credit hold is not a final charge. A missing final amount is not proof of zero usage.
 
-If the result is waiting or queued, use the configured Events task or a bounded follow-up. No progress percentage or completion time is guaranteed. If the monitor is absent or paused, fix that route's setup without treating it as an OAuth failure.
+For waiting work, check the same run again or use an available completion notification. An update does not authorize another run.
 
 For a confirmed failure, use only the returned eligible recovery action. A stale quote requires a fresh quote. Cancelled unclaimed work and unknown dispatched work have different remedies. Unknown work retains its exposure until reconciled; it must not trigger an automatic paid fallback.
 
